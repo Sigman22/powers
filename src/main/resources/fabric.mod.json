@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1, "id": "powers", "version": "${version}", "name": "Powers", "environment": "*",
+  "entrypoints": { "main": ["com.powers.PowersMod"], "client": ["com.powers.PowersClient"] },
+  "depends": { "fabricloader": ">=0.16", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
